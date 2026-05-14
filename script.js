@@ -3,6 +3,7 @@ const movieList = document.getElementById("movieList");
 const message = document.getElementById("message");
 
 async function searchMovie() {
+  console.log("Movie Finder");
   let movieName = input.value;
 
   if (movieName == "") {
