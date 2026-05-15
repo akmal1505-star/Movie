@@ -181,6 +181,16 @@ h1 span {
   font-weight: 500;
 }
 
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  color: #cbd5e1;
+  font-size: 14px;
+  border-top: 1px solid #374151;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   h1 {
